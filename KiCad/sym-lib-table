@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "CPC464")(type "KiCad")(uri "${KIPRJMOD}/CPC464.kicad_sym")(options "")(descr "Amstrad CPC 464 symbols"))
+)
