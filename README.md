@@ -5,6 +5,7 @@ A KiCad project recreation of the Amstrad CPC 464 MC0002D/Z70200 main board
 
 <img width="1498" height="592" alt="image" src="https://github.com/user-attachments/assets/45623b06-5090-4647-89d9-63004cae8d86" />
 
+<img width="1194" height="676" alt="image" src="https://github.com/user-attachments/assets/49f7985d-3d5e-48d4-aa87-3cc0968dd6d8" />
 
 >[!CAUTION]
 >USE AT YOUR OWN RISK.
