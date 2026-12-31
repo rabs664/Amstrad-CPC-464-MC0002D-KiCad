@@ -518,7 +518,7 @@
   (symbol "74LS32_1_1"
     (arc (start -3.81 3.81) (mid -2.54 0) (end -3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (arc (start -1.016 3.81) (mid 2.159 2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
-    (arc (start -1.016 -3.81) (mid 2.159 -2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+    (arc (start 3.81 0) (mid 1.9409 -2.5939) (end -1.016 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 3.81) (xy -1.016 3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 -3.81) (xy -1.016 -3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (pin input line (at -7.62 2.54 0) (length 4.445) (name "~" (effects (font (size 1.27 1.27)))) (number "1" (effects (font (size 1.016 1.016)))))
@@ -528,7 +528,7 @@
   (symbol "74LS32_2_1"
     (arc (start -3.81 3.81) (mid -2.54 0) (end -3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (arc (start -1.016 3.81) (mid 2.159 2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
-    (arc (start -1.016 -3.81) (mid 2.159 -2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+    (arc (start 3.81 0) (mid 1.9409 -2.5939) (end -1.016 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 3.81) (xy -1.016 3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 -3.81) (xy -1.016 -3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (pin input line (at -7.62 2.54 0) (length 4.445) (name "~" (effects (font (size 1.27 1.27)))) (number "4" (effects (font (size 1.016 1.016)))))
@@ -538,7 +538,7 @@
   (symbol "74LS32_3_1"
     (arc (start -3.81 3.81) (mid -2.54 0) (end -3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (arc (start -1.016 3.81) (mid 2.159 2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
-    (arc (start -1.016 -3.81) (mid 2.159 -2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+    (arc (start 3.81 0) (mid 1.9409 -2.5939) (end -1.016 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 3.81) (xy -1.016 3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 -3.81) (xy -1.016 -3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (pin input line (at -7.62 2.54 0) (length 4.445) (name "~" (effects (font (size 1.27 1.27)))) (number "9" (effects (font (size 1.016 1.016)))))
@@ -548,7 +548,7 @@
   (symbol "74LS32_4_1"
     (arc (start -3.81 3.81) (mid -2.54 0) (end -3.81 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (arc (start -1.016 3.81) (mid 2.159 2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
-    (arc (start -1.016 -3.81) (mid 2.159 -2.413) (end 3.81 0) (stroke (width 0.254) (type default)) (fill (type none)))
+    (arc (start 3.81 0) (mid 1.9409 -2.5939) (end -1.016 -3.81) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 3.81) (xy -1.016 3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (polyline (pts (xy -3.81 -3.81) (xy -1.016 -3.81)) (stroke (width 0.254) (type default)) (fill (type none)))
     (pin input line (at -7.62 2.54 0) (length 4.445) (name "~" (effects (font (size 1.27 1.27)))) (number "13" (effects (font (size 1.016 1.016)))))
