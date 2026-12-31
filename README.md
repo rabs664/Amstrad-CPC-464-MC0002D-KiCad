@@ -21,6 +21,9 @@ Claude has been used to re-create the schematic and PCB from the Amstrad Service
 ## Repository
 This repository contains the KiCad 10 project, images of a real PCB and a check list.
 
+## Acknowledgements
+- **CPC Wiki** for the great information.
+
 ## Project History
 ### 30 Dec 2026
 Initial Repository created.
